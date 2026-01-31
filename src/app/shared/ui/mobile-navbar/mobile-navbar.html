@@ -1,0 +1,8 @@
+<div class="mobile-nav">
+  @for (item of NavBarList; track item.name) {
+    <div class="mobile-nav__item">
+      <ng-icon [name]="item.icon" size="20" />
+      <h6>{{ item.name }}</h6>
+    </div>
+  }
+</div>

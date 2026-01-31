@@ -1,0 +1,28 @@
+.main-layout {
+  display: grid;
+  grid-template-areas:
+    'head'
+    'main';
+  width: 100%;
+  grid-template-rows: auto 1fr;
+  grid-template-columns: 1fr;
+
+  @media (width < 767px) {
+    // grid-template-rows: auto 1fr;
+    grid-template-areas:
+      'main'
+      'head';
+  }
+
+  &__head {
+    grid-area: head;
+  }
+
+  &__main {
+    grid-area: main;
+
+    @media (width < 767px) {
+      padding-bottom: 76px;
+    }
+  }
+}
